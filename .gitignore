@@ -5,6 +5,11 @@
 .Ruserdata
 .Rapp.history
 
+data/
+figs/
+output/
+images/
+
 # Python virtual envs
 venv/
 __pycache__/
